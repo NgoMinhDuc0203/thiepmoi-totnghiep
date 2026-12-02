@@ -1648,6 +1648,7 @@ button {
   letter-spacing: -0.5px;
   line-height: 1.15;
   margin-top: 4px;
+  white-space: nowrap;
 }
 
 /* 3. Tờ lịch Tháng 11 / 2026 */
@@ -2926,7 +2927,7 @@ button {
     font-size: 0.52rem;
   }
   .time-col-date {
-    font-size: 1.45rem;
+    font-size: clamp(1.18rem, 4.8vw, 1.45rem);
   }
   .month-calendar-sheet {
     max-width: 100%;
